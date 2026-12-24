@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Ordinith</title>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="52%">
+      <stop stop-color="#503c76"/><stop offset="1" stop-color="#211938"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="0" fill="url(#glow)"/>
+  <g transform="translate(256 256) scale(2.2)" fill="none" stroke="#d6baff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-85-48H-53C-8-48 8 48 53 48H85M-85 48H-53C-8 48 8-48 53-48H85M-85 0H-36M36 0H85"/>
+    <path d="M-53-48C-8-48 8 48 53 48" stroke="#211938" stroke-width="16"/>
+    <path d="M-85-48H-53C-8-48 8 48 53 48H85" stroke="#ffdfa1"/>
+    <g fill="#ffdfa1" stroke="none"><circle cx="-85" cy="-48" r="8"/><circle cx="85" cy="48" r="8"/></g>
+  </g>
+</svg>

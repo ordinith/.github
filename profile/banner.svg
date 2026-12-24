@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="254" viewBox="0 0 1000 254" role="img" aria-labelledby="title">
+  <title id="title">Ordinith · The order of execution.</title>
+  <defs>
+    <radialGradient id="glow" cx="81%" cy="50%" r="52%">
+      <stop stop-color="#503c76"/><stop offset="1" stop-color="#211938"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="254" rx="14" fill="url(#glow)"/>
+  <path d="M54 52H122" stroke="#d6baff" stroke-width="2"/>
+  <text x="50" y="135" fill="#fff5df" font-family="Georgia, 'Times New Roman', serif" font-size="76">Ordinith</text>
+  <text x="54" y="191" fill="#d6baff" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32">The order of execution.</text>
+  <g transform="translate(814 127)" fill="none" stroke="#d6baff">
+    <circle r="104" opacity=".45" stroke-dasharray="2 6" stroke-width="2"/>
+    <circle r="94" opacity=".3"/>
+    <path d="M-145 0H145M0-110V110" opacity=".25"/>
+  </g>
+  <g transform="translate(814 127)" fill="none" stroke="#d6baff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-85-48H-53C-8-48 8 48 53 48H85M-85 48H-53C-8 48 8-48 53-48H85M-85 0H-36M36 0H85"/>
+    <path d="M-53-48C-8-48 8 48 53 48" stroke="#211938" stroke-width="10"/>
+    <path d="M-85-48H-53C-8-48 8 48 53 48H85" stroke="#ffdfa1"/>
+    <g fill="#ffdfa1" stroke="none"><circle cx="-85" cy="-48" r="8"/><circle cx="85" cy="48" r="8"/></g>
+  </g>
+</svg>
