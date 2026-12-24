@@ -10,4 +10,4 @@ At Ordinith, we study how operating systems schedule work, manage memory and kee
 
 ---
 
-[Materith](https://github.com/materith) studies the physical limits of the machine. [cr8ops](https://github.com/cr8ops) builds tools for checking software changes.
+**Our projects** · [cr8ops](https://github.com/cr8ops) · [Apeiron Garden](https://github.com/apeiron-garden) · [Chrysopoet](https://github.com/chrysopoet) · [Materith](https://github.com/materith) · [Ordinith](https://github.com/ordinith)
