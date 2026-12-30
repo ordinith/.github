@@ -1,23 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="254" viewBox="0 0 1000 254" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="254" viewBox="0 0 1000 254" role="img" aria-labelledby="title">
   <title id="title">Ordinith · The order of execution.</title>
   <defs>
-    <radialGradient id="glow" cx="81%" cy="50%" r="52%">
-      <stop stop-color="#503c76"/><stop offset="1" stop-color="#211938"/>
+    <path id="sector" d="M-1.6-119L0-147L1.6-119Z M4-119L6-133L7-119Z M10-119L12-141L13-119Z M15-118L18-130L18-118Z M21-117L25-137L24-117Z M27-116L30-127L30-116Z"/>
+    <clipPath id="disc">
+    <circle cx="0" cy="0" r="120"/></clipPath>
+    <radialGradient id="sky">
+      <stop stop-color="#829aff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#829aff" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1000" height="254" rx="14" fill="url(#glow)"/>
-  <path d="M54 52H122" stroke="#d6baff" stroke-width="2"/>
-  <text x="50" y="135" fill="#fff5df" font-family="Georgia, 'Times New Roman', serif" font-size="76">Ordinith</text>
-  <text x="54" y="191" fill="#d6baff" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32">The order of execution.</text>
-  <g transform="translate(814 127)" fill="none" stroke="#d6baff">
-    <circle r="104" opacity=".45" stroke-dasharray="2 6" stroke-width="2"/>
-    <circle r="94" opacity=".3"/>
-    <path d="M-145 0H145M0-110V110" opacity=".25"/>
+  <rect width="1000" height="254" fill="#030508"/>
+  <g transform="translate(805 127)" fill="none" stroke="#829aff">
+    <ellipse rx="338" ry="283" fill="url(#sky)" stroke="none"/>
+    <g opacity=".26">
+      <circle cx="0" cy="0" r="145"/>
+    <circle cx="0" cy="0" r="151" stroke-dasharray="1 6"/>
+    <circle cx="0" cy="0" r="196"/>
+      <ellipse rx="251" ry="65" transform="rotate(-19)"/>
+      <ellipse rx="236" ry="78" transform="rotate(22)" stroke-dasharray="3 6"/>
+    </g>
+    <path transform="translate(-169 -71) scale(0.6)" fill="#829aff" stroke="none" d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/>
+    <path transform="translate(161 82) scale(0.6)" fill="#829aff" stroke="none" d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/>
+    <path transform="translate(119 -90) scale(0.4)" fill="#829aff" stroke="none" d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/>
+    <path transform="translate(-128 99) scale(0.4)" fill="#829aff" stroke="none" d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/>
+    <circle cx="-202" cy="22" r="2" fill="#829aff" stroke="none"/>
+    <circle cx="134" cy="-55" r="3" fill="#829aff" stroke="none"/>
+    <circle cx="-138" cy="44" r="3" fill="#829aff" stroke="none"/>
+    <circle cx="112" cy="92" r="2" fill="#829aff" stroke="none"/>
+    <circle cx="-183" cy="97" r="1.5" fill="#829aff" stroke="none"/>
+    <g transform="scale(.77)">
+      <g id="emblem" fill="none" stroke="#829aff" stroke-width="2">
+    <g id="rays" stroke="none" fill="#829aff">
+      <use xlink:href="#sector" transform="rotate(0)"/>
+      <use xlink:href="#sector" transform="rotate(15)"/>
+      <use xlink:href="#sector" transform="rotate(30)"/>
+      <use xlink:href="#sector" transform="rotate(45)"/>
+      <use xlink:href="#sector" transform="rotate(60)"/>
+      <use xlink:href="#sector" transform="rotate(75)"/>
+      <use xlink:href="#sector" transform="rotate(90)"/>
+      <use xlink:href="#sector" transform="rotate(105)"/>
+      <use xlink:href="#sector" transform="rotate(120)"/>
+      <use xlink:href="#sector" transform="rotate(135)"/>
+      <use xlink:href="#sector" transform="rotate(150)"/>
+      <use xlink:href="#sector" transform="rotate(165)"/>
+      <use xlink:href="#sector" transform="rotate(180)"/>
+      <use xlink:href="#sector" transform="rotate(195)"/>
+      <use xlink:href="#sector" transform="rotate(210)"/>
+      <use xlink:href="#sector" transform="rotate(225)"/>
+      <use xlink:href="#sector" transform="rotate(240)"/>
+      <use xlink:href="#sector" transform="rotate(255)"/>
+      <use xlink:href="#sector" transform="rotate(270)"/>
+      <use xlink:href="#sector" transform="rotate(285)"/>
+      <use xlink:href="#sector" transform="rotate(300)"/>
+      <use xlink:href="#sector" transform="rotate(315)"/>
+      <use xlink:href="#sector" transform="rotate(330)"/>
+      <use xlink:href="#sector" transform="rotate(345)"/>
+    </g>
+    <circle cx="0" cy="0" r="120" fill="#829aff"/>
+    <g clip-path="url(#disc)">
+      <circle cx="-13" cy="17" r="116" fill="#030508" stroke="none"/>
+      <path d="M-123 0H123" stroke-width="10" stroke="#030508"/>
+    </g>
+    <circle cx="0" cy="0" r="80" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="75" stroke-width="2.8" stroke-dasharray="1 5"/>
+    <path d="M0-105V-80M0 80V105M-95 0H-65M65 0H95" stroke-width="2"/>
+    <circle cx="0" cy="-100" r="5" fill="#829aff" stroke="none"/>
+    <circle cx="0" cy="100" r="5" fill="#829aff" stroke="none"/>
+    <g stroke-linejoin="miter">
+    <rect x="-65" y="-65" width="130" height="130" stroke-width="4"/>
+    <rect x="-58" y="-58" width="116" height="116" stroke-width="2"/>
+    <rect x="-36" y="-36" width="72" height="72" stroke-width="4"/>
+    <rect x="-29" y="-29" width="58" height="58" stroke-width="2"/>
+    <rect x="-14" y="-14" width="28" height="28" stroke-width="2"/>
+    <g transform="rotate(0)">
+    <path d="M0-92V-45M-65-65L-36-36M0-29V-14" stroke-width="2.5"/>
+    <circle cx="0" cy="-45" r="4" fill="#829aff" stroke="none"/></g>
+      <g transform="rotate(90)">
+    <path d="M0-92V-45M-65-65L-36-36M0-29V-14" stroke-width="2.5"/>
+    <circle cx="0" cy="-45" r="4" fill="#829aff" stroke="none"/></g>
+      <g transform="rotate(180)">
+    <path d="M0-92V-45M-65-65L-36-36M0-29V-14" stroke-width="2.5"/>
+    <circle cx="0" cy="-45" r="4" fill="#829aff" stroke="none"/></g>
+      <g transform="rotate(270)">
+    <path d="M0-92V-45M-65-65L-36-36M0-29V-14" stroke-width="2.5"/>
+    <circle cx="0" cy="-45" r="4" fill="#829aff" stroke="none"/></g>
+    <circle cx="0" cy="0" r="6" fill="#829aff" stroke="none"/></g>
+    <g transform="scale(-1 1)">
+    <circle cx="92" cy="0" r="4" fill="#829aff" stroke="none"/>
+    <circle cx="109" cy="0" r="7" fill="#030508"/>
+    <circle cx="126" cy="0" r="4.5" fill="#829aff" stroke="none"/>
+    <circle cx="137" cy="0" r="2.4" fill="#829aff" stroke="none"/></g>
+    <g transform="scale(1 1)">
+    <circle cx="92" cy="0" r="4" fill="#829aff" stroke="none"/>
+    <circle cx="109" cy="0" r="7" fill="#030508"/>
+    <circle cx="126" cy="0" r="4.5" fill="#829aff" stroke="none"/>
+    <circle cx="137" cy="0" r="2.4" fill="#829aff" stroke="none"/></g>
   </g>
-  <g transform="translate(814 127)" fill="none" stroke="#d6baff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M-85-48H-53C-8-48 8 48 53 48H85M-85 48H-53C-8 48 8-48 53-48H85M-85 0H-36M36 0H85"/>
-    <path d="M-53-48C-8-48 8 48 53 48" stroke="#211938" stroke-width="10"/>
-    <path d="M-85-48H-53C-8-48 8 48 53 48H85" stroke="#ffdfa1"/>
-    <g fill="#ffdfa1" stroke="none"><circle cx="-85" cy="-48" r="8"/><circle cx="85" cy="48" r="8"/></g>
+      <g class="light" stroke="#fff" stroke-width="3" opacity=".75">
+        <path d="M-36-115Q0-126 36-115" stroke="#fff" stroke-opacity=".6"/>
+        <path d="M0-121V-143M-7-119L-8-134M7-119L8-134" stroke="#fff"/>
+      </g>
+    </g>
+  </g>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .light { animation: sweep 12s linear infinite }
+      @keyframes sweep { to { transform: rotate(360deg) } }
+    }
+  </style>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="50" y="130" font-weight="700" font-size="76" letter-spacing="-1.5" fill="#f6f7fc">ordinith</text>
+    <text x="53" y="183" font-size="28" fill="#829aff">The order of execution.</text>
   </g>
 </svg>
