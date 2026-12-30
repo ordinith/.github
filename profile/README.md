@@ -1,12 +1,13 @@
 ![Ordinith — The order of execution.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.svg)
 
-## What should a computer forget between jobs?
+## Operating system execution and isolation research
 
-A test suite starts a fresh process for every test. Starting once and reusing that process could save time. Then a test passes only when another test runs first.
+Empirical study of how operating systems schedule work, manage memory and filesystems, isolate jobs, and enforce reversible runtime policies.
 
-At Ordinith, we study how operating systems schedule work, manage memory and keep jobs apart.
+- **Process isolation** — Controlled experiments testing what state can be safely reused across workers without leaking between jobs, paired with isolation controls and rollback paths.
+- **Runtime execution** — Offline execution probes and placement checks on macOS, including Core ML prediction verification, batching, and queueing behavior.
 
-**What can we safely reuse?** Try leaving a file open in one job and checking whether the next can read it. If that file crosses a boundary it should never cross, the faster run fails the experiment.
+Every study starts from small, reproducible probes on existing hardware. A faster run that crosses a forbidden boundary counts as a failed experiment.
 
 ---
 
