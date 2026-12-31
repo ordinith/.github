@@ -1,4 +1,4 @@
-![Ordinith — Three stones hover between slate walls, the middle one glowing red.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
+![ordinith — What passes between two stones?](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
 
 ## Operating system execution and isolation research
 
