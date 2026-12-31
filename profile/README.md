@@ -1,4 +1,4 @@
-![ordinith — Draw clean boundaries between processes.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
+![Ordinith — Three stones hover between slate walls, the middle one glowing red.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
 
 ## Operating system execution and isolation research
 
