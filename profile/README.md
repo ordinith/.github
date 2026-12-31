@@ -1,24 +1,24 @@
 ![ordinith — Matter flows. Order emerges.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
 
-## Operating system execution and isolation research
+## Where boundaries hold, and what passes between them
 
-Empirical study of how operating systems schedule work, manage memory and filesystems, isolate jobs, and enforce reversible runtime policies.
+Independent research into how work moves across boundaries, what stays separate, and what can always be undone.
 
-Every study starts from small, reproducible probes on existing hardware. A faster run that crosses a forbidden boundary counts as a failed experiment.
+Speed means nothing if a line is quietly crossed. Every inquiry starts small, leaves a trace, and knows its way back.
 
 ---
 
 <details>
 <summary>Tool reference</summary>
 
-### macOS probes
+### Current inquiries
 
-Use these probes to check process isolation and verify a local model’s output.
+Small instruments for observing boundaries and verifying what returns from the other side.
 
-| Product | CLI | What it does |
-|---|---|---|
-| [<img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/process.png" width="56" height="56" alt=""><br>**process**](https://raw.githubusercontent.com/ordinith/.github/main/profile/banners/process.png) | `process` | Test what workers can reuse without leaking state between jobs. |
-| [<img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/coreml.png" width="56" height="56" alt=""><br>**coreml**](https://raw.githubusercontent.com/ordinith/.github/main/profile/banners/coreml.png) | `coreml-probe` | Compare a Core ML prediction on the CPU with the expected result. |
+| Product | What it explores |
+|---|---|
+| <img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/process.png" width="56" height="56" alt=""><br>**process** | What can be carried forward safely, and what must remain behind a closed door. |
+| <img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/coreml.png" width="56" height="56" alt=""><br>**coreml** | Checking whether an outcome arrived whole, without relying on appearances. |
 
 </details>
 
