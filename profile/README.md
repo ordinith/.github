@@ -4,8 +4,12 @@
 
 Empirical study of how operating systems schedule work, manage memory and filesystems, isolate jobs, and enforce reversible runtime policies.
 
-- **Process isolation** — Controlled experiments testing what state can be safely reused across workers without leaking between jobs, paired with isolation controls and rollback paths.
-- **Runtime execution** — Offline execution probes and placement checks on macOS, including Core ML prediction verification, batching, and queueing behavior.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/ordinith/.github/main/profile/banners/process.png"><img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/process.png" width="56" height="56" alt=""><br><strong>process</strong></a><br>Test what workers can reuse without leaking state between jobs.</td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/ordinith/.github/main/profile/banners/coreml.png"><img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/coreml.png" width="56" height="56" alt=""><br><strong>coreml</strong></a><br>Check how Core ML runs predictions on macOS.</td>
+</tr>
+</table>
 
 Every study starts from small, reproducible probes on existing hardware. A faster run that crosses a forbidden boundary counts as a failed experiment.
 
