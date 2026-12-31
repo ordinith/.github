@@ -1,4 +1,4 @@
-![ordinith — What passes between two stones?](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
+![ordinith — What passes between two stones?](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png?v=37d7fd8)
 
 ## Operating system execution and isolation research
 
