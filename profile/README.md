@@ -1,4 +1,4 @@
-![Ordinith — The order of execution.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.svg)
+![ordinith — Draw clean boundaries between processes.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
 
 ## Operating system execution and isolation research
 
