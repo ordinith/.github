@@ -17,8 +17,8 @@ Small instruments for observing boundaries and verifying what returns from the o
 
 | Product | What it explores |
 |---|---|
-| <img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/process.png" width="56" height="56" alt=""><br>**process** | What can be carried forward safely, and what must remain behind a closed door. |
-| <img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/coreml.png" width="56" height="56" alt=""><br>**coreml** | Checking whether an outcome arrived whole, without relying on appearances. |
+| [<img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/process.png" width="56" height="56" alt=""><br>**process**](https://github.com/ordinith/process) | What can be carried forward safely, and what must remain behind a closed door. |
+| [<img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/coreml.png" width="56" height="56" alt=""><br>**coreml**](https://github.com/ordinith/coreml) | Checking whether an outcome arrived whole, without relying on appearances. |
 
 </details>
 
