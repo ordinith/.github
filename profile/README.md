@@ -1,4 +1,4 @@
-![ordinith — Matter flows. Order emerges.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
+![ordinith — Draw clean boundaries between processes.](https://raw.githubusercontent.com/ordinith/.github/main/profile/banner.png)
 
 ## Where boundaries hold, and what passes between them
 
@@ -11,7 +11,7 @@ Speed means nothing if a line is quietly crossed. Every inquiry starts small, le
 <details>
 <summary>Tool reference</summary>
 
-### Current inquiries
+### Stage 1 · Boundaries observed
 
 Small instruments for observing boundaries and verifying what returns from the other side.
 
@@ -19,6 +19,14 @@ Small instruments for observing boundaries and verifying what returns from the o
 |---|---|
 | [<img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/process.png" width="56" height="56" alt=""><br>**process**](https://github.com/ordinith/process) | What can be carried forward safely, and what must remain behind a closed door. |
 | [<img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/coreml.png" width="56" height="56" alt=""><br>**coreml**](https://github.com/ordinith/coreml) | Checking whether an outcome arrived whole, without relying on appearances. |
+
+### Stage 2 · Reversible form
+
+Bringing separate boundaries into calm, reversible order.
+
+| Product | What it explores |
+|---|---|
+| [<img src="https://raw.githubusercontent.com/ordinith/.github/main/profile/avatars/ordon.png" width="56" height="56" alt=""><br>**ordon**](https://github.com/ordinith/ordon) | Holding work in quiet sequence — able to yield, withdraw, and leave every line unbroken. |
 
 </details>
 
